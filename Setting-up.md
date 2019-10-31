@@ -11,6 +11,8 @@ You need to git clone the repo like this
 
 Once cloned you can do this 
 
+`git checkout docker`
+
 `docker-compose build`
 The above command will build the whole solution.
 
